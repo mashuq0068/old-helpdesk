@@ -1,0 +1,86 @@
+@import "frappe-ui/src/style.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+	.prose-f {
+		@apply break-normal max-w-none prose prose-code:break-all prose-code:whitespace-pre-wrap prose-img:border prose-img:rounded-lg prose-sm prose-table:table-fixed prose-td:border prose-td:border-gray-300 prose-td:p-2 prose-td:relative prose-th:bg-gray-100 prose-th:border prose-th:border-gray-300 prose-th:p-2 prose-th:relative
+	}
+}
+
+:root[data-theme="dark"] {
+  --surface-modal: #232323 !important; /* gray-700 */
+  --surface-cards: #1C1C1C !important; /* gray-800 */
+  --surface-gray-1: #232323 !important; /* gray-700 */
+  --surface-gray-2: #2B2B2B !important; /* gray-650 */
+  --surface-gray-3: #343434 !important; /* gray-600 */
+  --surface-gray-4: #424242 !important; /* gray-500 */
+  --surface-gray-5: #AFAFAF !important; /* gray-100 */
+  --surface-gray-6: #343434 !important; /* example */
+  --surface-gray-7: #AFAFAF !important; /* example */
+  --surface-white: #0F0F0F !important; /* gray-900 */
+
+  --surface-amber-1: #391E06 !important; /* amber-900 */
+  --surface-amber-2: #C57411 !important; /* amber-400 */
+
+  --surface-blue-1: #0A3B71 !important; /* blue-900 */
+  --surface-blue-2: #357FD8 !important; /* blue-500 */
+
+  --surface-cyan-1: #0B252D !important; /* cyan-900 */
+
+  --surface-green-1: #0B2E1C !important; /* green-900 */
+  --surface-green-2: #185028 !important; /* green-800 */
+  --surface-green-3: #317D50 !important; /* green-500 */
+
+  --surface-menu-bar: #0F0F0F !important; /* gray-900 */
+
+  --surface-orange-1: rgba(64, 31, 7, 0.8) !important; /* orange-900 / 0.8 */
+  --surface-pink-1: rgba(71, 20, 50, 0.8) !important; /* pink-900 / 0.8 */
+
+  --surface-red-1: rgba(54, 21, 21, 0.8) !important; /* red-900 / 0.8 */
+  --surface-red-2: rgba(76, 24, 24, 0.9) !important; /* red-800 / 0.9 */
+  --surface-red-3: #621B18 !important; /* red-700 */
+  --surface-red-4: #E43838 !important; /* red-400 */
+  --surface-red-5: #981F18 !important; /* red-600 */
+  --surface-red-6: #621B18 !important; /* red-700 */
+
+  --surface-selected: rgba(255,255,255,0.2) !important; /* example */
+
+  --surface-violet-1: #2E1146 !important; /* violet-900 */
+
+  --text-ink-gray-1: #232323 !important; /* gray-700 */
+  --text-ink-gray-2: #343434 !important; /* gray-500 */
+  --text-ink-gray-3: #424242 !important; /* gray-400 */
+  --text-ink-gray-4: #424242 !important; /* gray-400 */
+  --text-ink-gray-5: #AFAFAF !important; /* gray-300 */
+  --text-ink-gray-6: #AFAFAF !important; /* gray-250 */
+  --text-ink-gray-7: #fffdfd!important; /* gray-200 */
+  --text-ink-gray-8: #D4D4D4 !important; /* gray-100 */
+  --text-ink-gray-9: #F8F8F8 !important; /* white */
+
+  --text-ink-blue-1: #FFFFFF !important;
+  --text-ink-blue-2: #357FD8 !important;
+  --text-ink-blue-3: #5AAEF2 !important;
+
+  --text-ink-green-1: #FFFFFF !important;
+  --text-ink-green-2: #317D50 !important;
+  --text-ink-green-3: #B6EFB0 !important;
+
+  --text-ink-red-1: #FFFFFF !important;
+  --text-ink-red-2: #981F18 !important;
+  --text-ink-red-3: #B96D6D !important;
+  --text-ink-red-4: #E43838 !important;
+
+  --text-ink-amber-1: #FFFFFF !important;
+  --text-ink-amber-2: #C5A64D !important;
+  --text-ink-amber-3: #E79928 !important;
+  --outline-gray-modals :#9b9797 !important;
+
+  --text-ink-white: #0F0F0F !important;
+}
+
+
+
+
